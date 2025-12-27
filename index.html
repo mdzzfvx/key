@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Apocalypse ZX – Key Generator</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{
+  background:#05040b;color:#efeaff;
+  font-family:system-ui;text-align:center;padding:30px
+}
+.box{
+  max-width:400px;margin:auto;
+  background:#0c0a18;padding:20px;
+  border-radius:14px;
+  box-shadow:0 0 30px #7c3cff
+}
+button{
+  width:100%;padding:14px;
+  border:none;border-radius:10px;
+  background:linear-gradient(90deg,#7c3cff,#a65bff);
+  color:white;font-weight:800
+}
+input{
+  width:100%;padding:12px;margin-top:10px;
+  border-radius:10px;border:none
+}
+.key{
+  margin-top:14px;font-size:16px;
+  word-break:break-all;
+  background:#000;padding:12px;border-radius:10px
+}
+</style>
+</head>
+<body>
+
+<div class="box">
+  <h2>Apocalypse ZX</h2>
+  <p>Admin Key Generator</p>
+  <button onclick="gen()">GENERATE KEY</button>
+  <div class="key" id="out">---</div>
+</div>
+
+<script>
+function gen(){
+  const part = ()=>Math.random().toString(36).substring(2,6).toUpperCase();
+  const key = "ZX-" + part() + "-" + part() + "-" + part();
+  out.innerText = key;
+}
+</script>
+
+</body>
+</html>
